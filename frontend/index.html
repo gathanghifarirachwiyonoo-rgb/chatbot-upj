@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Prototipe chatbot untuk menguji tanya-jawab informasi publik Universitas Pembangunan Jaya.">
+    <title>Chatbot UPJ — Informasi publik kampus</title>
+    <link rel="icon" href="/assets/icons/ui-message-square.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <!-- TasteSkill: white-mint-tiles / Funnel Sans / soft. App screen, not a marketing page. -->
+    <a class="skip-link" href="#message">Lewati ke pertanyaan</a>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true"><img class="icon" src="/assets/icons/ui-message-square.svg" alt=""></span>
+          <div class="brand-copy">
+            <h1>Chatbot UPJ</h1>
+            <p>Prototipe informasi publik kampus</p>
+          </div>
+        </div>
+      </header>
+
+      <main id="main" class="chat-main">
+        <div class="chat-toolbar">
+          <h2>Percakapan</h2>
+          <button id="clear-button" class="button button-secondary" type="button" disabled>
+            <img class="icon" src="/assets/icons/ui-trash-2.svg" alt="" aria-hidden="true">
+            <span>Bersihkan chat</span>
+          </button>
+        </div>
+
+        <div id="conversation" class="conversation" role="log" aria-label="Percakapan dengan chatbot UPJ" aria-live="polite" aria-relevant="additions" tabindex="0">
+          <section id="empty-state" class="empty-state" aria-labelledby="empty-title">
+            <div class="empty-icon" aria-hidden="true"><img class="icon" src="/assets/icons/ui-message-square.svg" alt=""></div>
+            <h3 id="empty-title">Apa yang ingin Anda ketahui?</h3>
+            <p>Ajukan pertanyaan seputar Universitas Pembangunan Jaya.</p>
+            <div class="suggestions" aria-label="Contoh pertanyaan">
+              <button class="suggestion" type="button" data-question="Apa saja program studi di UPJ?">
+                <span>Apa saja program studi di UPJ?</span>
+                <img class="icon" src="/assets/icons/ui-arrow-up-right.svg" alt="" aria-hidden="true">
+              </button>
+              <button class="suggestion" type="button" data-question="Bagaimana cara mendaftar di UPJ?">
+                <span>Bagaimana cara mendaftar?</span>
+                <img class="icon" src="/assets/icons/ui-arrow-up-right.svg" alt="" aria-hidden="true">
+              </button>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="composer-section">
+        <form id="chat-form" novalidate>
+          <div class="composer-label-row">
+            <label for="message">Pertanyaan Anda</label>
+          </div>
+          <div id="input-frame" class="input-frame">
+            <textarea id="message" name="message" rows="2" placeholder="Tulis pertanyaan seputar UPJ…" aria-describedby="input-error character-count" required></textarea>
+            <button id="send-button" class="button button-primary" type="submit" disabled>
+              <span id="send-label">Kirim</span>
+              <img class="icon" src="/assets/icons/ui-arrow-up.svg" alt="" aria-hidden="true">
+            </button>
+          </div>
+          <p id="input-error" class="field-error" hidden></p>
+          <div class="composer-hints">
+            <span class="keyboard-hint">Enter untuk kirim <span aria-hidden="true">·</span> Shift+Enter untuk baris baru</span>
+            <span id="character-count" aria-live="off">0 / 2000</span>
+          </div>
+          <p id="request-status" class="request-status" role="status"></p>
+        </form>
+      </footer>
+    </div>
+    <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+    <div id="clipboard-status" class="sr-only" role="status" aria-live="polite"></div>
+    <noscript>Aktifkan JavaScript untuk mengirim pertanyaan.</noscript>
+  </body>
+</html>

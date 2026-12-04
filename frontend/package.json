@@ -1,0 +1,10 @@
+{
+  "name": "chatbot-upj-frontend",
+  "private": true,
+  "scripts": {
+    "build": "node --env-file-if-exists=.env build.mjs"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
