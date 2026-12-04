@@ -1,0 +1,68 @@
+# Secrets and local environment (keep shareable templates)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets/
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# JavaScript dependencies, build output, and deployment state
+node_modules/
+dist/
+build/
+coverage/
+.vercel/
+.netlify/
+*.tsbuildinfo
+
+# Notebook checkpoints, downloaded models, and training output
+.ipynb_checkpoints/
+.cache/
+checkpoints/
+runs/
+wandb/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.onnx
+pytorch_model*.bin
+adapter_model*.bin
+
+# Local tools, editor state, logs, and temporary files
+.mcp.json
+.taste-skill/
+.idea/
+.vscode/
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local document
+Template BITS 2026 Indonesia.docx
